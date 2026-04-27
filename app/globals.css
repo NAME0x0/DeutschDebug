@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #09090b;
+  color: #e4e4e7;
+}
+
+body {
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: rgba(251, 191, 36, 0.25);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #09090b; }
+::-webkit-scrollbar-thumb { background: #27272a; border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+
+.glass {
+  background: rgba(24, 24, 27, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.case-nom { @apply text-sky-300 border-sky-400/40 bg-sky-500/10; }
+.case-acc { @apply text-amber-300 border-amber-400/40 bg-amber-500/10; }
+.case-dat { @apply text-emerald-300 border-emerald-400/40 bg-emerald-500/10; }
+.case-gen { @apply text-violet-300 border-violet-400/40 bg-violet-500/10; }
+
+.ring-focus { @apply outline-none ring-2 ring-amber-400/60 ring-offset-2 ring-offset-zinc-950; }
+
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  @apply ring-focus;
+}
